@@ -216,7 +216,7 @@ PRODUCT_COPY_FILES += \
 ifeq ($(TARGET_INCLUDES_DOLBY),true)
 $(call inherit-product-if-exists, hardware/dolby/dolby.mk)
 PRODUCT_PACKAGES += \
-    DolbyAtmos
+    LunarisDolby
 endif
 
 ifeq ($(TARGET_INCLUDES_DolbyVision),true)
