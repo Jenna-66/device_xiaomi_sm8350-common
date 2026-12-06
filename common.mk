@@ -313,10 +313,6 @@ PRODUCT_VENDOR_PROPERTIES += \
     $(foreach tag,$(SPAMMY_LOG_TAGS),log.tag.$(tag)=E)
 endif
 
-# MatLog
-PRODUCT_PACKAGES += \
-    MatLog
-
 # microG
 -include vendor/microg/vendor_microg.mk
 
